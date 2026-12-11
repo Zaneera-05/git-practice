@@ -10,3 +10,5 @@ This is my first project using Git and GitHub.
 - Pushing changes
 - Pulling changes
 - Checking Git status
+
+This is my first GitHub practical!
